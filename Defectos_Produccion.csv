@@ -1,0 +1,677 @@
+id_registro,tipo_defecto,cantidad
+R001,Pieza incompleta,3
+R001,Rebaba no recuperable,3
+R001,Chispeado,2
+R001,Quemadura por gas,2
+R002,Pieza incompleta,7
+R002,Rebaba no recuperable,7
+R002,Chispeado,2
+R002,Quemadura por gas,3
+R003,Pieza incompleta,8
+R003,Rebaba no recuperable,4
+R003,Chispeado,4
+R004,Pieza incompleta,4
+R004,Quemadura por gas,1
+R005,Pieza incompleta,12
+R005,Rebaba no recuperable,2
+R005,Chispeado,10
+R005,Quemadura por gas,1
+R006,Pieza incompleta,8
+R006,Rebaba no recuperable,3
+R006,Chispeado,4
+R007,Pieza incompleta,5
+R007,Rebaba no recuperable,2
+R007,Chispeado,1
+R008,Pieza incompleta,7
+R008,Chispeado,4
+R008,Quemadura por gas,4
+R009,Pieza incompleta,4
+R009,Rebaba no recuperable,5
+R009,Chispeado,2
+R010,Pieza incompleta,13
+R010,Rebaba no recuperable,5
+R010,Chispeado,7
+R010,Quemadura por gas,2
+R011,Pieza incompleta,9
+R011,Rebaba no recuperable,3
+R011,Chispeado,3
+R011,Quemadura por gas,1
+R012,Pieza incompleta,9
+R012,Rebaba no recuperable,3
+R013,Pieza incompleta,6
+R013,Rebaba no recuperable,1
+R013,Chispeado,1
+R013,Quemadura por gas,1
+R014,Pieza incompleta,8
+R014,Rebaba no recuperable,2
+R014,Chispeado,4
+R015,Pieza incompleta,4
+R015,Rebaba no recuperable,1
+R015,Chispeado,1
+R015,Quemadura por gas,1
+R016,Pieza incompleta,8
+R016,Rebaba no recuperable,1
+R016,Chispeado,1
+R017,Pieza incompleta,2
+R017,Rebaba no recuperable,2
+R017,Chispeado,2
+R018,Pieza incompleta,6
+R018,Rebaba no recuperable,3
+R018,Chispeado,2
+R019,Pieza incompleta,2
+R019,Rebaba no recuperable,2
+R019,Chispeado,1
+R020,Pieza incompleta,5
+R020,Rebaba no recuperable,3
+R020,Chispeado,2
+R020,Quemadura por gas,1
+R021,Pieza incompleta,4
+R021,Rebaba no recuperable,4
+R021,Chispeado,3
+R021,Quemadura por gas,1
+R022,Pieza incompleta,3
+R022,Chispeado,2
+R022,Quemadura por gas,1
+R023,Pieza incompleta,1
+R023,Chispeado,1
+R024,Pieza incompleta,2
+R024,Rebaba no recuperable,1
+R024,Chispeado,3
+R025,Pieza incompleta,9
+R025,Rebaba no recuperable,2
+R025,Chispeado,1
+R025,Quemadura por gas,1
+R026,Pieza incompleta,8
+R026,Chispeado,2
+R026,Quemadura por gas,1
+R027,Pieza incompleta,5
+R027,Rebaba no recuperable,1
+R027,Chispeado,1
+R028,Pieza incompleta,6
+R028,Rebaba no recuperable,1
+R028,Chispeado,4
+R028,Quemadura por gas,2
+R029,Pieza incompleta,6
+R030,Pieza incompleta,8
+R030,Chispeado,2
+R030,Quemadura por gas,2
+R031,Pieza incompleta,7
+R031,Rebaba no recuperable,8
+R031,Chispeado,4
+R032,Pieza incompleta,8
+R032,Rebaba no recuperable,3
+R032,Chispeado,1
+R033,Pieza incompleta,3
+R033,Rebaba no recuperable,6
+R033,Chispeado,3
+R034,Pieza incompleta,6
+R034,Rebaba no recuperable,5
+R034,Chispeado,1
+R034,Quemadura por gas,1
+R035,Pieza incompleta,2
+R035,Rebaba no recuperable,1
+R035,Chispeado,1
+R036,Pieza incompleta,7
+R036,Rebaba no recuperable,1
+R036,Chispeado,2
+R037,Pieza incompleta,2
+R037,Rebaba no recuperable,3
+R038,Pieza incompleta,2
+R038,Rebaba no recuperable,5
+R038,Chispeado,1
+R038,Quemadura por gas,1
+R039,Pieza incompleta,9
+R039,Rebaba no recuperable,6
+R039,Quemadura por gas,1
+R040,Pieza incompleta,11
+R040,Rebaba no recuperable,1
+R040,Chispeado,2
+R040,Quemadura por gas,3
+R041,Pieza incompleta,7
+R041,Rebaba no recuperable,4
+R041,Chispeado,2
+R041,Quemadura por gas,3
+R042,Pieza incompleta,8
+R042,Rebaba no recuperable,2
+R042,Chispeado,1
+R043,Pieza incompleta,7
+R043,Rebaba no recuperable,4
+R043,Chispeado,4
+R043,Quemadura por gas,2
+R044,Pieza incompleta,3
+R044,Rebaba no recuperable,1
+R044,Chispeado,4
+R045,Pieza incompleta,7
+R045,Rebaba no recuperable,2
+R045,Chispeado,1
+R045,Quemadura por gas,2
+R046,Pieza incompleta,5
+R046,Rebaba no recuperable,1
+R046,Chispeado,4
+R046,Quemadura por gas,1
+R047,Pieza incompleta,6
+R047,Rebaba no recuperable,9
+R047,Chispeado,3
+R048,Pieza incompleta,5
+R048,Rebaba no recuperable,5
+R048,Quemadura por gas,2
+R049,Pieza incompleta,3
+R049,Rebaba no recuperable,1
+R049,Chispeado,5
+R049,Quemadura por gas,1
+R050,Pieza incompleta,4
+R050,Rebaba no recuperable,4
+R050,Chispeado,5
+R050,Quemadura por gas,3
+R051,Pieza incompleta,4
+R051,Rebaba no recuperable,1
+R051,Chispeado,1
+R052,Pieza incompleta,6
+R052,Rebaba no recuperable,6
+R052,Chispeado,3
+R052,Quemadura por gas,2
+R053,Pieza incompleta,6
+R053,Rebaba no recuperable,3
+R053,Chispeado,1
+R054,Pieza incompleta,3
+R054,Rebaba no recuperable,3
+R054,Chispeado,4
+R054,Quemadura por gas,1
+R055,Pieza incompleta,5
+R055,Rebaba no recuperable,1
+R055,Quemadura por gas,1
+R056,Pieza incompleta,4
+R056,Rebaba no recuperable,1
+R056,Chispeado,3
+R056,Quemadura por gas,1
+R057,Pieza incompleta,10
+R057,Rebaba no recuperable,6
+R057,Chispeado,4
+R057,Quemadura por gas,1
+R058,Pieza incompleta,4
+R058,Rebaba no recuperable,4
+R058,Chispeado,4
+R059,Pieza incompleta,6
+R059,Rebaba no recuperable,1
+R059,Chispeado,2
+R060,Pieza incompleta,4
+R060,Rebaba no recuperable,3
+R060,Chispeado,2
+R060,Quemadura por gas,1
+R061,Pieza incompleta,3
+R061,Rebaba no recuperable,5
+R062,Pieza incompleta,4
+R062,Rebaba no recuperable,3
+R062,Chispeado,2
+R062,Quemadura por gas,1
+R063,Pieza incompleta,3
+R063,Rebaba no recuperable,4
+R063,Chispeado,3
+R063,Quemadura por gas,1
+R064,Pieza incompleta,4
+R064,Quemadura por gas,3
+R065,Pieza incompleta,6
+R065,Rebaba no recuperable,5
+R065,Chispeado,1
+R065,Quemadura por gas,1
+R066,Pieza incompleta,4
+R066,Rebaba no recuperable,7
+R066,Chispeado,2
+R066,Quemadura por gas,2
+R067,Pieza incompleta,7
+R067,Rebaba no recuperable,2
+R067,Chispeado,2
+R067,Quemadura por gas,1
+R068,Pieza incompleta,12
+R068,Rebaba no recuperable,5
+R068,Chispeado,3
+R068,Quemadura por gas,1
+R069,Pieza incompleta,6
+R069,Rebaba no recuperable,3
+R069,Quemadura por gas,2
+R070,Pieza incompleta,3
+R070,Rebaba no recuperable,2
+R070,Chispeado,1
+R070,Quemadura por gas,2
+R071,Pieza incompleta,7
+R071,Rebaba no recuperable,5
+R071,Chispeado,2
+R071,Quemadura por gas,1
+R072,Pieza incompleta,4
+R072,Rebaba no recuperable,5
+R072,Chispeado,3
+R073,Pieza incompleta,3
+R073,Rebaba no recuperable,3
+R073,Chispeado,1
+R073,Quemadura por gas,2
+R074,Pieza incompleta,3
+R074,Chispeado,1
+R075,Pieza incompleta,7
+R075,Chispeado,3
+R076,Pieza incompleta,4
+R076,Rebaba no recuperable,3
+R076,Chispeado,2
+R076,Quemadura por gas,2
+R077,Pieza incompleta,6
+R077,Rebaba no recuperable,3
+R077,Chispeado,2
+R078,Pieza incompleta,3
+R078,Rebaba no recuperable,2
+R078,Chispeado,3
+R079,Pieza incompleta,4
+R079,Rebaba no recuperable,3
+R079,Chispeado,5
+R080,Pieza incompleta,7
+R080,Rebaba no recuperable,4
+R080,Chispeado,3
+R081,Pieza incompleta,5
+R081,Rebaba no recuperable,4
+R081,Chispeado,1
+R081,Quemadura por gas,2
+R082,Pieza incompleta,4
+R082,Rebaba no recuperable,1
+R082,Quemadura por gas,1
+R083,Pieza incompleta,6
+R083,Rebaba no recuperable,4
+R083,Chispeado,5
+R083,Quemadura por gas,1
+R084,Pieza incompleta,6
+R084,Rebaba no recuperable,3
+R084,Chispeado,4
+R084,Quemadura por gas,1
+R085,Pieza incompleta,2
+R085,Chispeado,1
+R086,Pieza incompleta,4
+R086,Rebaba no recuperable,4
+R086,Chispeado,4
+R086,Quemadura por gas,1
+R087,Pieza incompleta,4
+R087,Rebaba no recuperable,2
+R087,Chispeado,2
+R087,Quemadura por gas,2
+R088,Pieza incompleta,7
+R088,Rebaba no recuperable,1
+R088,Chispeado,1
+R088,Quemadura por gas,1
+R089,Pieza incompleta,7
+R089,Rebaba no recuperable,4
+R090,Pieza incompleta,7
+R090,Rebaba no recuperable,5
+R090,Quemadura por gas,2
+R091,Pieza incompleta,10
+R091,Rebaba no recuperable,3
+R091,Chispeado,5
+R092,Pieza incompleta,3
+R092,Rebaba no recuperable,5
+R092,Chispeado,5
+R092,Quemadura por gas,2
+R093,Pieza incompleta,7
+R093,Rebaba no recuperable,5
+R093,Chispeado,3
+R093,Quemadura por gas,2
+R094,Pieza incompleta,8
+R094,Rebaba no recuperable,1
+R094,Chispeado,4
+R094,Quemadura por gas,1
+R095,Pieza incompleta,5
+R095,Rebaba no recuperable,3
+R095,Quemadura por gas,1
+R096,Pieza incompleta,6
+R096,Rebaba no recuperable,2
+R096,Chispeado,1
+R097,Pieza incompleta,5
+R097,Rebaba no recuperable,3
+R097,Chispeado,3
+R097,Quemadura por gas,2
+R098,Pieza incompleta,9
+R098,Rebaba no recuperable,1
+R098,Chispeado,2
+R098,Quemadura por gas,1
+R099,Pieza incompleta,2
+R099,Rebaba no recuperable,1
+R099,Chispeado,3
+R100,Pieza incompleta,1
+R100,Rebaba no recuperable,5
+R100,Chispeado,1
+R101,Pieza incompleta,8
+R101,Rebaba no recuperable,3
+R101,Chispeado,2
+R102,Pieza incompleta,5
+R102,Rebaba no recuperable,6
+R102,Chispeado,4
+R102,Quemadura por gas,1
+R103,Pieza incompleta,8
+R103,Rebaba no recuperable,1
+R103,Chispeado,2
+R103,Quemadura por gas,1
+R104,Pieza incompleta,5
+R104,Rebaba no recuperable,1
+R104,Chispeado,2
+R105,Pieza incompleta,6
+R105,Chispeado,2
+R106,Pieza incompleta,6
+R106,Rebaba no recuperable,3
+R106,Chispeado,3
+R106,Quemadura por gas,3
+R107,Pieza incompleta,3
+R107,Rebaba no recuperable,1
+R107,Quemadura por gas,1
+R108,Pieza incompleta,5
+R108,Rebaba no recuperable,1
+R108,Chispeado,6
+R108,Quemadura por gas,3
+R109,Pieza incompleta,9
+R109,Chispeado,2
+R110,Pieza incompleta,3
+R110,Rebaba no recuperable,3
+R110,Chispeado,1
+R111,Pieza incompleta,3
+R111,Rebaba no recuperable,3
+R111,Chispeado,2
+R112,Pieza incompleta,5
+R112,Rebaba no recuperable,3
+R112,Chispeado,5
+R112,Quemadura por gas,2
+R113,Pieza incompleta,4
+R113,Rebaba no recuperable,3
+R113,Chispeado,1
+R114,Pieza incompleta,6
+R114,Rebaba no recuperable,5
+R114,Chispeado,1
+R115,Pieza incompleta,6
+R115,Rebaba no recuperable,6
+R115,Chispeado,2
+R116,Pieza incompleta,6
+R116,Rebaba no recuperable,3
+R116,Chispeado,2
+R117,Pieza incompleta,4
+R117,Rebaba no recuperable,2
+R117,Chispeado,4
+R118,Pieza incompleta,6
+R118,Rebaba no recuperable,2
+R118,Chispeado,2
+R118,Quemadura por gas,3
+R119,Pieza incompleta,2
+R119,Rebaba no recuperable,1
+R120,Pieza incompleta,6
+R120,Rebaba no recuperable,3
+R120,Chispeado,5
+R120,Quemadura por gas,1
+R121,Pieza incompleta,3
+R121,Rebaba no recuperable,6
+R121,Chispeado,2
+R122,Pieza incompleta,5
+R122,Rebaba no recuperable,6
+R122,Chispeado,2
+R122,Quemadura por gas,1
+R123,Pieza incompleta,2
+R123,Rebaba no recuperable,3
+R123,Chispeado,4
+R123,Quemadura por gas,2
+R124,Pieza incompleta,5
+R124,Rebaba no recuperable,1
+R124,Quemadura por gas,2
+R125,Pieza incompleta,6
+R125,Rebaba no recuperable,3
+R125,Chispeado,1
+R126,Pieza incompleta,1
+R126,Rebaba no recuperable,4
+R126,Chispeado,1
+R127,Pieza incompleta,10
+R127,Rebaba no recuperable,6
+R127,Chispeado,4
+R128,Pieza incompleta,8
+R128,Rebaba no recuperable,5
+R128,Chispeado,1
+R128,Quemadura por gas,1
+R129,Pieza incompleta,6
+R129,Rebaba no recuperable,5
+R129,Chispeado,1
+R129,Quemadura por gas,1
+R130,Pieza incompleta,6
+R130,Rebaba no recuperable,3
+R130,Chispeado,1
+R130,Quemadura por gas,1
+R131,Pieza incompleta,6
+R131,Rebaba no recuperable,2
+R131,Chispeado,6
+R131,Quemadura por gas,1
+R132,Pieza incompleta,5
+R132,Rebaba no recuperable,3
+R132,Chispeado,3
+R132,Quemadura por gas,1
+R133,Pieza incompleta,6
+R133,Rebaba no recuperable,5
+R133,Chispeado,1
+R133,Quemadura por gas,2
+R134,Pieza incompleta,5
+R134,Rebaba no recuperable,6
+R134,Chispeado,2
+R134,Quemadura por gas,2
+R135,Pieza incompleta,1
+R135,Chispeado,1
+R135,Quemadura por gas,1
+R136,Pieza incompleta,7
+R136,Rebaba no recuperable,2
+R136,Quemadura por gas,1
+R137,Pieza incompleta,10
+R137,Rebaba no recuperable,1
+R137,Chispeado,2
+R137,Quemadura por gas,1
+R138,Pieza incompleta,3
+R138,Rebaba no recuperable,4
+R139,Pieza incompleta,2
+R139,Rebaba no recuperable,3
+R139,Chispeado,2
+R139,Quemadura por gas,3
+R140,Pieza incompleta,7
+R140,Rebaba no recuperable,7
+R140,Chispeado,4
+R140,Quemadura por gas,1
+R141,Pieza incompleta,15
+R141,Rebaba no recuperable,5
+R141,Chispeado,2
+R141,Quemadura por gas,1
+R142,Pieza incompleta,8
+R142,Rebaba no recuperable,2
+R142,Chispeado,2
+R142,Quemadura por gas,2
+R143,Pieza incompleta,8
+R143,Rebaba no recuperable,5
+R143,Chispeado,3
+R144,Pieza incompleta,6
+R144,Rebaba no recuperable,5
+R144,Chispeado,3
+R144,Quemadura por gas,2
+R145,Pieza incompleta,4
+R145,Rebaba no recuperable,1
+R145,Chispeado,4
+R145,Quemadura por gas,1
+R146,Pieza incompleta,6
+R146,Chispeado,2
+R146,Quemadura por gas,1
+R147,Pieza incompleta,8
+R147,Chispeado,1
+R147,Quemadura por gas,2
+R148,Pieza incompleta,2
+R148,Rebaba no recuperable,2
+R148,Quemadura por gas,1
+R149,Pieza incompleta,7
+R149,Rebaba no recuperable,1
+R149,Chispeado,2
+R149,Quemadura por gas,1
+R150,Pieza incompleta,4
+R150,Rebaba no recuperable,1
+R150,Chispeado,2
+R151,Pieza incompleta,3
+R151,Rebaba no recuperable,8
+R151,Chispeado,2
+R151,Quemadura por gas,2
+R152,Pieza incompleta,3
+R152,Rebaba no recuperable,1
+R152,Chispeado,1
+R153,Pieza incompleta,2
+R153,Rebaba no recuperable,1
+R153,Chispeado,1
+R153,Quemadura por gas,1
+R154,Pieza incompleta,8
+R154,Rebaba no recuperable,8
+R154,Chispeado,2
+R154,Quemadura por gas,3
+R155,Pieza incompleta,2
+R155,Rebaba no recuperable,2
+R155,Chispeado,2
+R156,Pieza incompleta,6
+R156,Rebaba no recuperable,2
+R157,Pieza incompleta,7
+R157,Rebaba no recuperable,1
+R157,Chispeado,3
+R158,Pieza incompleta,3
+R158,Rebaba no recuperable,1
+R158,Chispeado,5
+R158,Quemadura por gas,1
+R159,Pieza incompleta,2
+R159,Rebaba no recuperable,5
+R159,Chispeado,1
+R160,Pieza incompleta,4
+R160,Rebaba no recuperable,6
+R160,Chispeado,2
+R160,Quemadura por gas,1
+R161,Pieza incompleta,3
+R161,Rebaba no recuperable,1
+R162,Pieza incompleta,6
+R162,Rebaba no recuperable,2
+R162,Chispeado,1
+R163,Pieza incompleta,10
+R163,Rebaba no recuperable,4
+R163,Chispeado,4
+R163,Quemadura por gas,1
+R164,Pieza incompleta,7
+R164,Rebaba no recuperable,3
+R164,Chispeado,4
+R164,Quemadura por gas,3
+R165,Pieza incompleta,4
+R165,Rebaba no recuperable,2
+R165,Chispeado,4
+R165,Quemadura por gas,1
+R166,Pieza incompleta,9
+R166,Rebaba no recuperable,2
+R166,Chispeado,2
+R166,Quemadura por gas,2
+R167,Pieza incompleta,9
+R167,Rebaba no recuperable,1
+R167,Chispeado,3
+R167,Quemadura por gas,2
+R168,Pieza incompleta,2
+R168,Rebaba no recuperable,1
+R168,Chispeado,2
+R168,Quemadura por gas,1
+R169,Pieza incompleta,5
+R169,Chispeado,1
+R169,Quemadura por gas,1
+R170,Pieza incompleta,4
+R170,Rebaba no recuperable,3
+R170,Chispeado,2
+R170,Quemadura por gas,1
+R171,Pieza incompleta,5
+R171,Rebaba no recuperable,3
+R171,Chispeado,3
+R172,Pieza incompleta,10
+R172,Rebaba no recuperable,5
+R172,Chispeado,3
+R172,Quemadura por gas,2
+R173,Pieza incompleta,1
+R173,Rebaba no recuperable,2
+R173,Chispeado,2
+R173,Quemadura por gas,1
+R174,Pieza incompleta,5
+R174,Rebaba no recuperable,4
+R174,Chispeado,5
+R174,Quemadura por gas,2
+R175,Pieza incompleta,9
+R175,Rebaba no recuperable,3
+R175,Chispeado,3
+R175,Quemadura por gas,3
+R176,Pieza incompleta,7
+R176,Rebaba no recuperable,5
+R176,Chispeado,3
+R176,Quemadura por gas,1
+R177,Pieza incompleta,7
+R177,Rebaba no recuperable,4
+R177,Chispeado,1
+R177,Quemadura por gas,3
+R178,Pieza incompleta,4
+R178,Rebaba no recuperable,2
+R178,Chispeado,1
+R178,Quemadura por gas,1
+R179,Pieza incompleta,6
+R179,Rebaba no recuperable,1
+R179,Chispeado,3
+R179,Quemadura por gas,2
+R180,Pieza incompleta,6
+R180,Rebaba no recuperable,5
+R180,Chispeado,1
+R180,Quemadura por gas,1
+R181,Pieza incompleta,7
+R181,Rebaba no recuperable,6
+R181,Chispeado,1
+R181,Quemadura por gas,1
+R182,Pieza incompleta,4
+R182,Rebaba no recuperable,3
+R182,Chispeado,5
+R182,Quemadura por gas,1
+R183,Rebaba no recuperable,2
+R183,Chispeado,1
+R183,Quemadura por gas,1
+R184,Pieza incompleta,4
+R184,Chispeado,2
+R184,Quemadura por gas,1
+R185,Pieza incompleta,5
+R185,Rebaba no recuperable,7
+R185,Chispeado,3
+R186,Pieza incompleta,6
+R186,Rebaba no recuperable,3
+R186,Chispeado,2
+R186,Quemadura por gas,2
+R187,Pieza incompleta,2
+R187,Rebaba no recuperable,1
+R187,Chispeado,1
+R188,Pieza incompleta,7
+R188,Rebaba no recuperable,2
+R188,Chispeado,1
+R188,Quemadura por gas,1
+R189,Pieza incompleta,6
+R189,Rebaba no recuperable,3
+R190,Chispeado,2
+R191,Pieza incompleta,4
+R191,Rebaba no recuperable,3
+R191,Quemadura por gas,4
+R192,Pieza incompleta,8
+R192,Rebaba no recuperable,1
+R192,Chispeado,1
+R193,Pieza incompleta,7
+R193,Rebaba no recuperable,3
+R193,Chispeado,1
+R194,Pieza incompleta,7
+R194,Rebaba no recuperable,5
+R194,Chispeado,2
+R194,Quemadura por gas,1
+R195,Pieza incompleta,2
+R195,Rebaba no recuperable,2
+R196,Pieza incompleta,6
+R196,Rebaba no recuperable,1
+R197,Pieza incompleta,10
+R197,Rebaba no recuperable,3
+R197,Chispeado,4
+R197,Quemadura por gas,1
+R198,Pieza incompleta,6
+R198,Rebaba no recuperable,3
+R198,Chispeado,2
+R198,Quemadura por gas,1
+R199,Pieza incompleta,8
+R199,Rebaba no recuperable,3
+R199,Chispeado,3
+R199,Quemadura por gas,2
+R200,Pieza incompleta,4
+R200,Rebaba no recuperable,3
+R200,Chispeado,4
