@@ -13,3 +13,4 @@ __pycache__/
 # Configuración local y archivos sensibles
 .env
 .env.*
+EDA_DataFactory_respaldo.ipynb

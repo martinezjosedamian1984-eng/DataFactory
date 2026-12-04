@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataFactory JoyDami</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DataFactory JoyDami</h1>
+        <p>Sistema de Analítica Industrial</p>
+    </header>
+
+    <main>
+        <section class="panel panel-economico">
+
+    <h2>Simulador económico de umbrales</h2>
+
+    <p>
+        Evaluación del costo de los errores de clasificación
+        sobre 40 corridas de prueba.
+    </p>
+
+    <div class="costos">
+
+        <div class="tarjeta-costo">
+
+            <label for="costo-fp">
+                Costo por falso positivo (ARS)
+            </label>
+
+            <input type="number"
+                   id="costo-fp"
+                   min="0"
+                   max="50000"
+                   step="1000"
+                   value="10000">
+
+            <input type="range"
+                   id="slider-fp"
+                   min="0"
+                   max="50000"
+                   step="1000"
+                   value="10000">
+
+            <p>Inspección innecesaria</p>
+
+        </div>
+
+        <div class="tarjeta-costo">
+
+            <label for="costo-fn">
+                Costo por falso negativo (ARS)
+            </label>
+
+            <input type="number"
+                   id="costo-fn"
+                   min="0"
+                   max="300000"
+                   step="5000"
+                   value="150000">
+
+            <input type="range"
+                   id="slider-fn"
+                   min="0"
+                   max="300000"
+                   step="5000"
+                   value="150000">
+
+            <p>Scrap elevado no detectado</p>
+
+        </div>
+
+    </div>
+
+    <div class="tabla-contenedor">
+
+        <table class="tabla-umbrales">
+
+            <thead>
+                <tr>
+                    <th>Umbral</th>
+                    <th>Recall</th>
+                    <th>FP</th>
+                    <th>FN</th>
+                    <th>Costo estimado</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabla-economica">
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="grafico-costos">
+
+        <h3>Comparación de costos estimados</h3>
+
+        <div id="barras-economicas"></div>
+
+    </div>
+
+    <div class="conclusion-economica">
+
+        <h3>Umbral económicamente más conveniente</h3>
+
+        <h2 id="mejor-umbral">30%</h2>
+
+        <p>Reducción de costo respecto al umbral del 50%:</p>
+
+        <h2 id="ahorro-economico">$140.000</h2>
+
+    </div>
+
+    <button type="button" id="restablecer-costos">
+        Restablecer valores originales
+    </button>
+
+    <p class="nota-metodologica">
+        Costos hipotéticos y datos simulados.
+        Este simulador no modifica el umbral operativo
+        del modelo de Machine Learning, fijado en 30%.
+        Se requiere validación independiente.
+    </p>
+
+</section>
+        <section class="panel">
+            <h2>Simulador predictivo de scrap</h2>
+            <p>Ingrese los parámetros de producción.</p>
+
+            <form id="form-prediccion">
+
+                <label for="id_maquina">Máquina</label>
+                <select id="id_maquina">
+                    <option value="M01">Inyectora M01</option>
+                    <option value="M02">Inyectora M02</option>
+                    <option value="M03">Inyectora M03</option>
+                </select>
+
+                <label for="turno">Turno</label>
+                <select id="turno">
+                    <option value="Dia">Día</option>
+                    <option value="Noche">Noche</option>
+                </select>
+
+                <label for="material">Material</label>
+                <select id="material">
+                    <option value="PP">Polipropileno</option>
+                    <option value="ABS">ABS</option>
+                    <option value="PP_FV">PP con fibra de vidrio</option>
+                </select>
+
+                <label for="presion">Configuración de presión</label>
+                <input type="number" id="presion"
+                       min="65" max="80" value="75" required>
+
+                <label for="velocidad">Configuración de velocidad</label>
+                <input type="number" id="velocidad"
+                       min="18" max="26" value="22" required>
+
+                <button type="submit">
+                    Analizar riesgo de scrap
+                </button>
+
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Resultado de la predicción</h2>
+
+            <div id="resultado" aria-live="polite">
+                <p>Esperando datos de producción...</p>
+            </div>
+        </section>
+
+        <section class="panel panel-dashboard">
+
+    <h2>Dashboard de producción</h2>
+
+    <p>
+        Análisis interactivo de producción, productividad,
+        scrap y distribución de defectos industriales.
+    </p>
+
+    <div class="dashboard-preview">
+
+    <img src="/static/dashboard_powerbi.png"
+         alt="Dashboard de producción y calidad industrial"
+         class="imagen-dashboard">
+
+    </div>
+
+    <a href="https://app.powerbi.com/groups/me/reports/41a4c97f-a3ee-4499-aa95-2b87003eb09f/f0dea2c403180c667730?experience=power-bi"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn-powerbi">
+
+        📊 Abrir dashboard interactivo
+
+    </a>
+
+    <p class="nota-metodologica">
+        Microsoft Power BI | Datos simulados de octubre de 2026.
+        Requiere iniciar sesión con una cuenta autorizada.
+    </p>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>DataFactory JoyDami | Ciencia de Datos e IA</p>
+        <p>Proyecto académico con datos simulados</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

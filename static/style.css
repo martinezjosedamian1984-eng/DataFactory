@@ -1,0 +1,456 @@
+/* Configuración general */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1421;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #15283d, #1e3a5f);
+    padding: 35px;
+    text-align: center;
+    border-bottom: 3px solid #38bdf8;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+/* Contenedor principal */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Paneles */
+.panel {
+    background-color: #152234;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.panel h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.panel p {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+/* Dashboard de Power BI */
+.panel:last-child {
+    grid-column: 1 / -1;
+    min-height: 250px;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #cbd5e1;
+}
+
+input, select {
+    background-color: #0b1421;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 16px;
+    width: 100%;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #38bdf8;
+}
+
+/* Botón de predicción */
+button {
+    background-color: #0284c7;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+/* Resultado de la predicción */
+#resultado {
+    background-color: #0b1421;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    min-height: 180px;
+    border: 1px solid #334155;
+}
+
+.probabilidad {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.alerta {
+    color: #f87171;
+}
+
+.normal {
+    color: #4ade80;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background-color: #152234;
+    border-top: 1px solid #334155;
+    font-size: 14px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+
+/* Panel de evaluación económica */
+.panel-economico {
+    grid-column: 1 / -1;
+}
+
+/* Tarjetas de costos */
+.costos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.tarjeta-costo {
+    background-color: #0b1421;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.tarjeta-costo h3 {
+    color: #fbbf24;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* Tabla de comparación de umbrales */
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+.tabla-umbrales {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.tabla-umbrales th {
+    background-color: #1e3a5f;
+    color: #38bdf8;
+    padding: 15px;
+    text-align: center;
+}
+
+.tabla-umbrales td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+}
+
+.tabla-umbrales tr:hover {
+    background-color: #1e293b;
+}
+
+/* Resaltamos el umbral seleccionado */
+.umbral-seleccionado {
+    background-color: rgba(34, 197, 94, 0.10);
+    color: #4ade80;
+    font-weight: bold;
+}
+
+/* Conclusión económica */
+.conclusion-economica {
+    background-color: #0b1421;
+    border-left: 4px solid #4ade80;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.conclusion-economica h3 {
+    color: #4ade80;
+    margin-bottom: 10px;
+}
+
+.nota-metodologica {
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 768px) {
+    .costos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Gráfico económico de umbrales */
+
+.grafico-costos {
+    background-color: #0b1421;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.grafico-costos h3 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.fila-costo {
+    margin-bottom: 20px;
+}
+
+.fila-costo span {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.barra-fondo {
+    background-color: #334155;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 28px;
+}
+
+.barra-costo {
+    background-color: #0284c7;
+    height: 100%;
+    border-radius: 6px;
+}
+
+.barra-optima {
+    background-color: #22c55e;
+}
+
+/* Simulador económico interactivo */
+
+.tarjeta-costo label {
+    display: block;
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+/* Campos para ingresar costos manualmente */
+
+.tarjeta-costo input[type="number"] {
+    color: #fbbf24;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Controles deslizantes */
+
+.tarjeta-costo input[type="range"] {
+    width: 100%;
+    padding: 0;
+    accent-color: #38bdf8;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+/* Animación de las barras económicas */
+
+.barra-costo {
+    transition: width 0.5s ease,
+                background-color 0.3s ease;
+}
+
+/* Información de falsos positivos y negativos */
+
+.detalle-errores {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.detalle-fp {
+    color: #fbbf24;
+}
+
+.detalle-fn {
+    color: #f87171;
+}
+
+/* Indicadores económicos */
+
+#mejor-umbral,
+#ahorro-economico {
+    color: #4ade80;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+/* Botón para restablecer los costos */
+
+#restablecer-costos {
+    width: 100%;
+    background-color: #1e3a5f;
+    border: 1px solid #475569;
+}
+
+#restablecer-costos:hover {
+    background-color: #2563eb;
+}
+
+/* Dashboard de Power BI */
+
+.panel-dashboard {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+/* Botón de acceso a Power BI */
+
+.btn-powerbi {
+    display: inline-block;
+    background-color: #fbbf24;
+    color: #0b1421;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 20px 0;
+    transition: background-color 0.3s,
+                transform 0.3s;
+}
+
+.btn-powerbi:hover {
+    background-color: #f59e0b;
+    transform: translateY(-3px);
+}
+
+/* Vista previa del dashboard de Power BI */
+
+.dashboard-preview {
+    margin: 25px 0;
+}
+
+.imagen-dashboard {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+/* Ajustes responsive para dispositivos móviles */
+
+@media (max-width: 480px) {
+
+    main {
+        width: 100%;
+        padding: 12px;
+        margin: 15px auto;
+        gap: 15px;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .panel {
+        min-width: 0;
+        padding: 15px;
+    }
+
+    header {
+        padding: 20px 12px;
+    }
+
+    .tarjeta-costo,
+    .grafico-costos,
+    .conclusion-economica,
+    #resultado {
+        min-width: 0;
+        padding: 15px;
+    }
+
+    .tabla-contenedor {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .tabla-umbrales th,
+    .tabla-umbrales td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .btn-powerbi {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .probabilidad {
+        font-size: 36px;
+    }
+}
