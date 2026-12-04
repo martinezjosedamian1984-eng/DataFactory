@@ -238,7 +238,19 @@ http://127.0.0.1:8000/docs
 
 ## Aplicación online
 
-Despliegue pendiente de publicación y validación.
+DataFactory se encuentra desplegado en Render.
+
+🔗 https://datafactory.onrender.com
+
+La aplicación permite utilizar los simuladores predictivo
+y económico, además de visualizar el dashboard industrial.
+
+El alojamiento utiliza el plan gratuito de Render, por lo
+que el primer acceso puede demorar debido a la suspensión
+del servidor por inactividad.
+
+El informe interactivo de Power BI requiere una cuenta
+autorizada de Microsoft.
 
 ## Limitaciones
 
